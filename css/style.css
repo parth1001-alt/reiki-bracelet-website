@@ -1,0 +1,382 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #f9f9f9;
+  text-align: center;
+}
+/**body {
+  background-color: yellow !important;
+}**/
+
+
+
+h1 {
+  font-family: 'Libre Baskerville', serif;
+  font-style: italic;
+  font-size: 42px;
+  color: #5b2c83;
+  letter-spacing: 2px;
+  font-weight: 400;
+}
+
+p {
+  font-size: 20px;
+  color: #444;
+  margin-top: 15px;
+}
+.hero {
+  max-width: 800px;
+  margin: 120px auto 0; /* top space control */
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 12px 30px;
+  background-color: #5b2c83;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  border-radius: 30px;
+  letter-spacing: 1px;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background-color: white;
+  border-bottom: 1px solid #eee;
+}
+
+.logo {
+  font-family: 'Libre Baskerville', serif;
+  font-style: italic;
+  font-size: 24px;
+  color: #5b2c83;
+}
+
+.navbar nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #444;
+  font-size: 15px;
+}
+
+.navbar nav a:hover {
+  color: #5b2c83;
+}
+.benefits {
+  max-width: 1100px;
+  margin: 120px auto;
+  padding: 0 20px;
+}
+
+.benefits h2 {
+  font-family: 'Libre Baskerville', serif;
+  font-style: italic;
+  font-size: 32px;
+  color: #5b2c83;
+  margin-bottom: 60px;
+}
+
+.benefit-boxes {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+
+.box {
+  background-color: white;
+  padding: 40px 30px;
+  border-radius: 14px;
+  width: 300px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+}
+
+.box h3 {
+  color: #5b2c83;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.box p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #555;
+}
+.products {
+  max-width: 1100px;
+  margin: 120px auto;
+  padding: 0 20px;
+}
+
+.products h2 {
+  font-family: 'Libre Baskerville', serif;
+  font-style: italic;
+  font-size: 32px;
+  color: #5b2c83;
+  margin-bottom: 60px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  justify-content: center;
+}
+
+
+.product-card {
+  background-color: white;
+  padding: 35px 30px;
+  border-radius: 14px;
+  width: 320px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+}
+
+.product-card h3 {
+  color: #5b2c83;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.stones {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 12px;
+}
+
+.desc {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.price {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.btn-small {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 8px 20px;
+  background-color: #5b2c83;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.contact {
+  background-color: #f4f1f8;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.contact h2 {
+  font-family: 'Libre Baskerville', serif;
+  font-style: italic;
+  font-size: 32px;
+  color: #5b2c83;
+  margin-bottom: 30px;
+}
+
+.contact-text {
+  font-size: 17px;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 40px;
+}
+.footer {
+  background-color: #ffffff;
+  padding: 40px 20px;
+  text-align: center;
+  border-top: 1px solid #eee;
+}
+
+.footer p {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 8px;
+}
+
+.footer-note {
+  font-size: 12px;
+  color: #999;
+}
+/* =========================
+   MOBILE RESPONSIVE (ADD THIS)
+========================= */
+
+@media (max-width: 768px) {
+
+  /* Navbar */
+  .navbar {
+    padding: 15px 20px;
+  }
+
+  .navbar nav a {
+    margin-left: 12px;
+    font-size: 14px;
+  }
+
+  /* Hero */
+  .hero {
+    margin-top: 80px;
+    padding: 80px 20px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  /* Benefits section center */
+  .benefit-boxes {
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+  }
+
+  .box {
+    width: 90%;
+    text-align: center;
+  }
+
+  /* Products section center */
+  .product-grid {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+
+  .product-card {
+    width: 90%;
+    text-align: center;
+  }
+
+  /* Contact */
+  .contact {
+    padding: 80px 20px;
+  }
+
+
+.fade-in {
+  opacity: 0;
+  animation: calmFadeOnly 3s ease-in-out forwards;
+}
+
+@keyframes calmFadeOnly {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+/* =========================
+   SECTION B – ANIMATION POLISH
+========================= */
+
+.fade-in {
+  opacity: 0;
+  animation: calmFadeOnly 3s ease-in-out forwards;
+}
+
+/* different delays for smooth flow */
+.delay-1 { animation-delay: 0.4s; }
+.delay-2 { animation-delay: 0.8s; }
+.delay-3 { animation-delay: 1.2s; }
+.delay-4 { animation-delay: 1.6s; }
+
+@keyframes calmFadeOnly {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+/* =========================
+   SECTION C – MOBILE NAVBAR
+========================= */
+
+.menu-toggle {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+  color: #5b2c83;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+  .menu-toggle {
+    display: block;
+    font-size: 26px;
+    cursor: pointer;
+    color: #5b2c83;
+  }
+
+  .navbar {
+    padding: 15px 20px;
+  }
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: white;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    border-top: 1px solid #eee;
+  }
+
+  .nav-links a {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+}
+/* =========================
+   FORCE MENU ICON CLICK FIX
+========================= */
+
+.menu-toggle {
+  z-index: 9999;
+  position: relative;
+  pointer-events: auto;
+}
+/* ===== NAVBAR DESKTOP RESET ===== */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 60px;
+  background-color: white;
+}
+
+.navbar .logo {
+  font-family: 'Libre Baskerville', serif;
+  font-style: italic;
+  font-size: 28px;
+  color: #5b2c83;
+}
+
+.navbar a {
+  text-decoration: none;   
+  color: #5b2c83;         
+  margin-left: 20px;
+  font-size: 15px;
+}
+
+.menu-toggle {
+  display: none; 
+}
+
